@@ -1,0 +1,13 @@
+plugins { id "com.android.application" version "8.5.2" }
+
+android {
+    namespace "com.jarvis.app"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.jarvis.app"
+        minSdk 26
+        targetSdk 29
+        versionCode 1
+        versionName "0.1"
+    }
+}
